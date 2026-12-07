@@ -328,7 +328,7 @@ Create:
 **Repository variable**
 
 ```text
-DOCKERHUB_USERNAME = ankittripathidev
+DOCKERHUB_USERNAME = ankittripathidocker
 ```
 
 **Repository secret**
