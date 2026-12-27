@@ -157,7 +157,6 @@ sonar.exclusions=**/node_modules/**,**/dist/**,**/build/**,**/.github/**
 
 ---
 
-
 ## Step 5. Create GitHub Actions Workflows
 
 Create the directory:
@@ -920,6 +919,5 @@ docker compose up -d
 ## Project Objective
 
 Build an automated DevSecOps CI/CD pipeline integrating code quality, testing, SAST, secret scanning, dependency scanning, Docker image security, SonarQube, AWS EC2 deployment, and DAST using reusable GitHub Actions workflows.
-
 
 ![DevSecOps GitHub-Actions CI/CD Pipeline](images/devsecops.png)
