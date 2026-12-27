@@ -99,3 +99,7 @@ Configure the SonarQube scan using the official GitHub Action.
 
 - [SonarQube Documentation](https://docs.sonarsource.com/sonarqube-server/)
 - [SonarQube GitHub Action](https://github.com/SonarSource/sonarqube-scan-action)
+
+## Architecture
+
+![DevSecOps GitHub-Actions CI/CD Pipeline](images/devsecops.png)
