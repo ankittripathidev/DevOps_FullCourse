@@ -102,4 +102,4 @@ Configure the SonarQube scan using the official GitHub Action.
 
 ## Architecture
 
-![DevSecOps GitHub-Actions CI/CD Pipeline](images/devsecops.png)
+![SonarQube Setup](images/sonarQube.png)
