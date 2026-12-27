@@ -82,7 +82,7 @@ Verify: **GitHub → Settings → Actions → Runners → Idle / Online**
 
 ---
 
-## 4. SonarQube Community Server Setup
+## Step 4. SonarQube Community Server Setup
 
 Run SonarQube on EC2:
 
@@ -136,7 +136,29 @@ Navigate to:
 
 ---
 
-## 5. Create GitHub Actions Workflows
+## **Create SonarQube Configuration File**
+
+Create `sonar-project.properties` in your project root directory.
+
+**File: `sonar-project.properties`**
+
+```properties
+# Project Information
+sonar.projectKey=devboard
+sonar.projectName=DevBoard-DevSecOps
+sonar.projectVersion=1.0
+
+# Source Code
+sonar.sources=.
+
+# Exclude unnecessary files
+sonar.exclusions=**/node_modules/**,**/dist/**,**/build/**,**/.github/**
+```
+
+---
+
+
+## Step 5. Create GitHub Actions Workflows
 
 Create the directory:
 
@@ -632,7 +654,7 @@ jobs:
 
 ---
 
-## 6. Main Workflow – Call All Reusable Workflows
+## Step 6. Main Workflow – Call All Reusable Workflows
 
 **File:** `devSecOps.yml`
 
@@ -716,7 +738,7 @@ jobs:
 
 ---
 
-## 7. GitHub Actions Secrets & Variables
+## Step 7. GitHub Actions Secrets & Variables
 
 Navigate to:
 
@@ -753,7 +775,7 @@ Navigate to:
 
 ---
 
-## 8. Environment Configuration
+## Setp 8. Environment Configuration
 
 **File:** `.env.example`
 
@@ -786,7 +808,7 @@ cp .env.example .env
 
 ---
 
-## 9. CI/CD Pipeline Overview
+## Step 9. CI/CD Pipeline Overview
 
 ### Continuous Integration (CI)
 
@@ -821,7 +843,7 @@ cp .env.example .env
 
 ---
 
-## 10. EC2 Restart – Important Checklist
+## Step 10. EC2 Restart – Important Checklist
 
 **EC2 Public IP may change after stopping and starting the instance.**
 
@@ -898,3 +920,6 @@ docker compose up -d
 ## Project Objective
 
 Build an automated DevSecOps CI/CD pipeline integrating code quality, testing, SAST, secret scanning, dependency scanning, Docker image security, SonarQube, AWS EC2 deployment, and DAST using reusable GitHub Actions workflows.
+
+
+![DevSecOps GitHub-Actions CI/CD Pipeline](images/devsecops.png)
